@@ -36,6 +36,8 @@ namespace backend
 					await userManager.AddToRoleAsync(adminUser, "Admin");
 				}
 			}
+
+
 		}
 	}
 }
